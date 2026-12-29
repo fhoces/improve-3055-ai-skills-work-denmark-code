@@ -1,0 +1,15 @@
+input: task_fake.csv
+respondents: 1250
+PCA sample: 1156
+regression sample: 1106
+occupation groups in regression sample: {'High': 641, 'Middling': 255, 'Low': 210}
+R-squared: {'Monotony': 0.111, 'Constraints': 0.085, 'HPWP1': 0.059, 'Autonomy': 0.036, 'HPWP2': 0.019}
+
+Table 5 layout (AI.decisions), marginal effect (robust SE):
+  High     Monotony: -0.478 (0.137)  Constraints: 0.492 (0.171)  HPWP1: 0.233 (0.145)  Autonomy: -0.132 (0.136)  HPWP2: 0.221 (0.139)  
+  Middling Monotony: -0.071 (0.281)  Constraints: -0.025 (0.205)  HPWP1: 0.904 (0.212)  Autonomy: 0.265 (0.215)  HPWP2: 0.209 (0.188)  
+  Low      Monotony: 0.341 (0.309)  Constraints: 0.556 (0.321)  HPWP1: 0.004 (0.266)  Autonomy: 0.321 (0.284)  HPWP2: -0.210 (0.240)  
+Table 6 layout (AI.orders), marginal effect (robust SE):
+  High     Monotony: 0.351 (0.282)  Constraints: 0.999 (0.339)  HPWP1: -0.271 (0.302)  Autonomy: -0.896 (0.222)  HPWP2: -0.179 (0.289)  
+  Middling Monotony: 0.692 (0.299)  Constraints: 1.333 (0.344)  HPWP1: 0.357 (0.271)  Autonomy: 0.173 (0.306)  HPWP2: 0.052 (0.248)  
+  Low      Monotony: 0.291 (0.336)  Constraints: 0.653 (0.325)  HPWP1: 0.182 (0.250)  Autonomy: -0.225 (0.246)  HPWP2: -0.038 (0.241)  

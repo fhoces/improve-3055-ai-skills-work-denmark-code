@@ -1,0 +1,50 @@
+PASS	T1 Table 5 High Monotony	ours from Table 8 -0.289 vs printed -0.289
+PASS	T1 Table 5 Middling Monotony	ours from Table 8 -0.013 vs printed -0.012
+PASS	T1 Table 5 Low Monotony	ours from Table 8 -0.210 vs printed -0.210
+PASS	T1 Table 6 High Monotony	ours from Table 8 0.011 vs printed 0.011
+PASS	T1 Table 6 Middling Monotony	ours from Table 8 0.607 vs printed 0.607
+PASS	T1 Table 6 Low Monotony	ours from Table 8 -0.325 vs printed -0.326
+PASS	T1 Table 5 High Constraints	ours from Table 8 0.390 vs printed 0.390
+PASS	T1 Table 5 Middling Constraints	ours from Table 8 0.141 vs printed 0.141
+PASS	T1 Table 5 Low Constraints	ours from Table 8 -0.112 vs printed -0.112
+PASS	T1 Table 6 High Constraints	ours from Table 8 0.679 vs printed 0.679
+PASS	T1 Table 6 Middling Constraints	ours from Table 8 1.239 vs printed 1.238
+PASS	T1 Table 6 Low Constraints	ours from Table 8 0.776 vs printed 0.776
+FAIL	T1 Table 5 High HPWP1	ours from Table 8 0.400 vs printed 0.340
+PASS	T1 Table 5 Middling HPWP1	ours from Table 8 0.930 vs printed 0.930
+PASS	T1 Table 5 Low HPWP1	ours from Table 8 0.486 vs printed 0.486
+PASS	T1 Table 6 High HPWP1	ours from Table 8 -0.204 vs printed -0.204
+PASS	T1 Table 6 Middling HPWP1	ours from Table 8 -0.198 vs printed -0.197
+PASS	T1 Table 6 Low HPWP1	ours from Table 8 0.424 vs printed 0.424
+PASS	T1 Table 5 High Autonomy	ours from Table 8 0.029 vs printed 0.029
+PASS	T1 Table 5 Middling Autonomy	ours from Table 8 0.140 vs printed 0.140
+PASS	T1 Table 5 Low Autonomy	ours from Table 8 -0.218 vs printed -0.218
+PASS	T1 Table 6 High Autonomy	ours from Table 8 -0.528 vs printed -0.528
+PASS	T1 Table 6 Middling Autonomy	ours from Table 8 0.040 vs printed 0.039
+PASS	T1 Table 6 Low Autonomy	ours from Table 8 0.241 vs printed 0.241
+PASS	T1 Table 5 High HPWP2	ours from Table 8 0.327 vs printed 0.327
+PASS	T1 Table 5 Middling HPWP2	ours from Table 8 0.390 vs printed 0.390
+PASS	T1 Table 5 Low HPWP2	ours from Table 8 0.130 vs printed 0.130
+PASS	T1 Table 6 High HPWP2	ours from Table 8 0.258 vs printed 0.258
+PASS	T1 Table 6 Middling HPWP2	ours from Table 8 -0.018 vs printed -0.018
+PASS	T1 Table 6 Low HPWP2	ours from Table 8 0.332 vs printed 0.332
+PASS	T2 Table 3 columns unit length	sums of squares 1.0000, 0.9999, 1.0001, 1.0001, 1.0001
+FAIL	T2 Table 3 columns orthogonal	largest cross product 0.1913
+PASS	T2b Table 3 x sqrt(Table 9) is a varimax optimum	rotation from it differs from identity by 0.0147
+PASS	T3 Table 9 proportion = variance/14	sum 0.5405 vs printed 0.5405
+PASS	T4 regression N	ours 1106 vs independent 1106
+PASS	T4 occupation group counts	ours {'High': 641, 'Middling': 255, 'Low': 210} vs independent {'High': 641, 'Middling': 255, 'Low': 210}
+PASS	T4 weighted item shares	largest gap 0.00e+00
+PASS	T4 weighted shares of AI use and controls	AI.decisions ours 0.1421 vs independent 0.1421; 14 vs 14 columns
+PASS	T5 weighted OLS and HC1 SE vs statsmodels	largest gap coef 3.1e-15, SE 1.4e-14
+PASS	T6 our Table 3 columns unit length	largest gap 2.2e-16
+PASS	T6 rotated loadings keep the first five eigenvalues	largest gap 4.0e-15
+PASS	T6 rotated variances sum to first five eigenvalues	7.754271 vs 7.754271
+PASS	T7 planted AI.decisions Middling HPWP1	planted +1.0 (latent units), ours +0.904 (SE 0.212)
+PASS	T7 planted AI.orders High Constraints	planted +1.0 (latent units), ours +0.999 (SE 0.339)
+PASS	T7 planted AI.orders High Autonomy	planted -0.7 (latent units), ours -0.896 (SE 0.222)
+PASS	T7 planted AI.orders Middling Monotony	planted +0.7 (latent units), ours +0.692 (SE 0.299)
+PASS	T7 planted AI.orders Middling Constraints	planted +1.0 (latent units), ours +1.333 (SE 0.344)
+PASS	T7 planted AI.orders Low Constraints	planted +1.0 (latent units), ours +0.653 (SE 0.325)
+
+46 passed, 2 failed

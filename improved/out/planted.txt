@@ -1,0 +1,8 @@
+no planted error: 0 unexpected failures []
+CAUGHT	(a) wrong filter: 'Sometimes' coded as yes	failing: T4 weighted item shares
+CAUGHT	(b) wrong weight: unweighted regressions	failing: T5 weighted OLS and HC1 SE vs statsmodels
+CAUGHT	(c) wrong grouping: ISCO digit 5 in Middling	failing: T4 occupation group counts
+CAUGHT	(d) wrong aggregation: Low built with the Middling interaction	failing: T1 Table 5 Low Monotony, T1 Table 6 Low Monotony, T1 Table 5 Low Constraints, T1 Table 6 Low Constraints ...
+CAUGHT	(e) wrong filter: AI used weekly counted as daily	failing: T4 weighted shares of AI use and controls
+CAUGHT	(f) wrong merge: ISCED 5 (short tertiary) put in >2 years tertiary	failing: T4 weighted shares of AI use and controls
+CAUGHT	(g) wrong occupation digit: leading zero of the code not restored	failing: T4 regression N, T4 occupation group counts, T4 weighted item shares, T4 weighted shares of AI use and controls ...

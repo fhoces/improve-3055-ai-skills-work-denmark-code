@@ -1,0 +1,3 @@
+file	public address	date	sha256
+task_fake.csv	none: made up by code/make_fake.py (n 1250, seed 20190401); not data of the study	2026-12-29	1635cc3a81c695f6ca44a8bce6b0cbc48850c049e4727d574bfe0ec5ef3156a4
+fake_truth.json	none: made up by code/make_fake.py (n 1250, seed 20190401); not data of the study	2026-12-29	81c20bf50806f90170175b224fa4b842bbe4ee465c1b83fa6a9609ce388d2298
