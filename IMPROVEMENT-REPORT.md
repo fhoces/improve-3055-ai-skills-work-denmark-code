@@ -5,8 +5,8 @@
 | Study | The impact of artificial intelligence on skills at work in Denmark |
 | Authors | Jacob Rubæk Holm and Edward Lorenz, 2022 |
 | Version used | Accepted manuscript (Aalborg University portal) of the article in New Technology, Work and Employment 37(1), 79-101, https://doi.org/10.1111/ntwe.12215 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code of ours written from the paper for the chain to Tables 5 and 6, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code of ours written from the paper for the chain to Tables 5 and 6, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus, under the census project's improvement protocol |
 | Cost | 5.33 dollars at API list prices: 2.24 for the searches, the code and its checks and 3.09 for the second check and this repository |
